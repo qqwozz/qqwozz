@@ -1,15 +1,6 @@
 <div align="center">
-  <img src="assets/tvv.jpg" alt="The Last Supper by Leonardo da Vinci" width="100%">
-</div>
-
-<div align="center">
-
-# qqwozz
-
-<img src="assets/typing.svg" width="520" alt="Backend Developer — Go | Python | C++ — Building things that work">
-
-<br>
-
+  <img src="assets/tvv.jpg" alt="The Last Supper by Leonardo da Vinci" width="100%"><br>
+  <img src="assets/typing.svg" width="100%" alt="qqwozz — Backend Developer · Go | Python | C++">
 </div>
 
 <img src="assets/avatar.png" alt="" width="24%" align="left">
