@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300" role="img" aria-labelledby="title">
+  <title id="title">qqwozz — Backend developer · Go, Python, C++</title>
+  <defs>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#484440"/>
+    </pattern>
+    <linearGradient id="fade">
+      <stop offset="0" stop-color="#121213"/>
+      <stop offset="1" stop-color="#121213" stop-opacity="0"/>
+    </linearGradient>
+    <path id="star" d="M0-12 Q1-1 12 0 Q1 1 0 12 Q-1 1-12 0 Q-1-1 0-12" fill="#fff5df"/>
+    <g id="meridians">
+      <ellipse rx="25" ry="110"/>
+      <ellipse rx="49" ry="110"/>
+      <ellipse rx="69" ry="110"/>
+      <ellipse rx="86" ry="110"/>
+      <ellipse rx="99" ry="110"/>
+      <ellipse rx="107" ry="110"/>
+      <path d="M0-110V110"/>
+    </g>
+    <ellipse id="orbit" rx="211" ry="43"/>
+  </defs>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      #signal { animation: pulse 3s ease-in-out infinite }
+      #track { animation: travel 36s linear infinite }
+      @keyframes pulse { 50% { opacity: .35 } }
+      @keyframes travel { to { stroke-dashoffset: -240 } }
+    }
+  </style>
+  <rect width="1000" height="300" rx="18" fill="#121213"/>
+  <rect x="380" width="610" y="6" height="288" fill="url(#grid)"/>
+  <rect x="380" width="290" height="300" fill="url(#fade)"/>
+  <g transform="translate(762 150) rotate(-23)">
+    <use href="#orbit" fill="none" stroke="#ff733c" stroke-width="2"/>
+    <ellipse id="track" rx="230" ry="61" fill="none" stroke="#b09f89" stroke-dasharray="4 8"/>
+    <g fill="none" stroke="#f6e8d1" stroke-width="1.25">
+      <circle r="110" fill="#171616"/>
+      <use href="#meridians"/>
+      <use href="#meridians" transform="rotate(90)"/>
+    </g>
+    <path d="M-211 0A211 43 0 0 0 211 0" fill="none" stroke="#121213" stroke-width="10"/>
+    <path d="M-211 0A211 43 0 0 0 211 0" fill="none" stroke="#ff733c" stroke-width="3"/>
+    <circle cx="-166" cy="26.5" r="10" fill="#ff733c"/>
+    <circle cx="183" cy="-21.4" r="5" fill="#fff5df"/>
+  </g>
+  <use href="#star" x="604" y="79"/>
+  <use href="#star" x="919" y="219"/>
+  <use href="#star" transform="translate(538 145) scale(.55)"/>
+  <g font-family="Consolas, 'Courier New', monospace" fill="#fff5df">
+    <circle id="signal" cx="59" cy="61" r="8" fill="#ff733c"/>
+    <text x="84" y="69" font-size="24" letter-spacing="3">BACKEND DEVELOPER</text>
+    <text x="45" y="177" font-family="Arial, Helvetica, sans-serif" font-weight="900" font-size="124" letter-spacing="-7">qqwozz</text>
+    <text x="50" y="254" font-size="26">Go <tspan fill="#ff733c">/</tspan> Python <tspan fill="#ff733c">/</tspan> C++</text>
+  </g>
+</svg>
