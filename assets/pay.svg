@@ -1,6 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 56 56" width="56" height="56">
-  <rect width="56" height="56" rx="12" fill="#171616"/>
-  <g stroke="#ff814d" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none">
-    <rect x="11" y="15" width="34" height="26" rx="4"/><path d="M11 23h34M17 34h7"/>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" width="132" height="32" viewBox="0 0 132 32">
+  <rect width="132" height="32"/>
+  <path fill="white" fill-rule="evenodd" transform="translate(9 6) scale(2)" d="M0 1h10v8H0ZM1 2v1h8V2ZM1 5v3h8V5ZM2 6h3v1H2Z"/>
+  <text x="40" y="21" font-family="Consolas, monospace" font-size="15" font-weight="bold" letter-spacing="1" fill="white">QW PAY</text>
 </svg>

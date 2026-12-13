@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="106" viewBox="0 0 520 106">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      #role { animation: type 9s steps(17) infinite }
+      #stack { animation: second 9s steps(17) infinite }
+      #line { animation: third 9s steps(25) infinite }
+      @keyframes type {
+        0%, 100% { width: 0 }
+        18%, 99% { width: 260px }
+      }
+      @keyframes second {
+        0%, 20%, 100% { width: 0 }
+        38%, 99% { width: 260px }
+      }
+      @keyframes third {
+        0%, 40%, 100% { width: 0 }
+        66%, 99% { width: 380px }
+      }
+    }
+  </style>
+  <defs>
+    <clipPath id="a"><rect id="role" width="260" height="32"/></clipPath>
+    <clipPath id="b"><rect id="stack" width="260" height="32"/></clipPath>
+    <clipPath id="c"><rect id="line" width="380" height="32"/></clipPath>
+  </defs>
+  <rect width="520" height="106"/>
+  <g font-family="'Courier New', monospace" font-size="25" font-weight="bold" fill="white">
+    <text transform="translate(132 3)" y="24" clip-path="url(#a)">Backend Developer</text>
+    <text transform="translate(132 36)" y="24" clip-path="url(#b)">Go | Python | C++</text>
+    <text transform="translate(72 69)" y="24" clip-path="url(#c)">Building things that work</text>
+  </g>
+</svg>

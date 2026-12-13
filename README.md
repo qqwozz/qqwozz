@@ -1,50 +1,102 @@
-<img src="assets/orbit.svg" width="100%" alt="qqwozz — Backend developer · Go, Python, C++">
+<div align="center">
+  <img src="assets/tvv.jpg" alt="The Last Supper by Leonardo da Vinci" width="100%">
+</div>
 
-<p align="center">
-  <strong>Open to Go backend roles</strong> &nbsp;·&nbsp;
-  <a href="mailto:qqwozz@internet.ru">Email</a> &nbsp;·&nbsp;
-  <a href="https://t.me/qqwozz">Telegram</a> &nbsp;·&nbsp;
-  <a href="https://leetcode.com/u/oonixxxxx/">LeetCode</a>
-</p>
+<div align="center">
 
-<p>I build APIs and payment services in Go and Python. I like figuring out where requests spend their time and how to keep latency low as traffic grows.</p>
+# qqwozz
 
-<p>Outside work, I solve competitive programming problems and occasionally spend three hours automating a five-minute task.</p>
+<img src="assets/typing.svg" width="520" alt="Backend Developer — Go | Python | C++ — Building things that work">
 
-<h2>Selected projects</h2>
+<br>
 
-<table>
-  <tr>
-    <td><img src="assets/pay.svg" width="44" alt=""></td>
-    <td><strong><a href="https://github.com/qqwozz/qw_pay">QW Pay</a></strong><br>
-    Go payment service handling 3,000+ requests per second with p99 latency under 15 ms.</td>
-  </tr>
-  <tr>
-    <td><img src="assets/shop.svg" width="44" alt=""></td>
-    <td><strong><a href="https://github.com/qqwozz/enf-shop">ENF Shop</a></strong><br>
-    E-commerce platform with payment integration and backend APIs running in Docker.</td>
-  </tr>
-  <tr>
-    <td><img src="assets/rubium.svg" width="44" alt=""></td>
-    <td><strong><a href="https://github.com/qqwozz/Rubium">Rubium</a></strong><br>
-    Open-source learning environment.</td>
-  </tr>
-</table>
+</div>
 
-<h2>Tools I use</h2>
+<img src="assets/avatar.png" alt="" width="24%" align="left">
 
-<ul>
-  <li><strong>Backend</strong> &nbsp; Go · Python · C++ · FastAPI · Django</li>
-  <li><strong>Data</strong> &nbsp; PostgreSQL · Redis · MySQL · MongoDB</li>
-  <li><strong>Infrastructure</strong> &nbsp; Linux · Docker · Kubernetes · AWS · Nginx</li>
-  <li><strong>Monitoring</strong> &nbsp; Prometheus · Grafana</li>
-</ul>
+### Hey there! I'm qqwozz
 
-<h2>Contributions</h2>
+Backend developer focused on Go and Python. I build APIs, payment services, and backend infrastructure — with a particular interest in high-load systems, concurrency, and squeezing out latency.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/qqwozz/qqwozz/output/github-contribution-grid-snake-dark.svg">
-  <img src="https://raw.githubusercontent.com/qqwozz/qqwozz/output/github-contribution-grid-snake.svg" width="100%" alt="A snake tracing my GitHub contributions">
-</picture>
+Currently looking for Go backend roles where performance and clean architecture actually matter.
 
-<p align="center"><em>Code is never finished. It only becomes slightly less terrible over time.</em></p>
+When I'm not shipping code, I'm solving competitive programming problems, reading about system design, or turning a five-minute task into a three-hour automation project.
+
+<br clear="all">
+
+<img src="assets/qqwozz_github_banner_v2.svg" width="100%" alt="qqwozz — Backend Engineering">
+
+<h3><img src="assets/projects.svg" width="100%" alt="Featured Projects"></h3>
+
+<img src="assets/illustration.png" alt="" width="20%" align="right">
+
+<a href="https://github.com/qqwozz/qw_pay"><img src="assets/pay.svg" width="132" alt="QW Pay"></a><br>
+Payment processing in Go — 3,000+ RPS with p99 latency under 15 ms.
+
+<a href="https://github.com/qqwozz/enf-shop"><img src="assets/shop.svg" width="132" alt="ENF Shop"></a><br>
+E-commerce platform with payments, backend APIs and Docker.
+
+<a href="https://github.com/qqwozz/Rubium"><img src="assets/rubium.svg" width="132" alt="Rubium"></a><br>
+Open-source learning environment.
+<br clear="all"/>
+
+<div align="center">
+  <img src="assets/banner1.jpg" alt="Connect" width="100%">
+  <br><br>
+
+  <a href="https://github.com/qqwozz">
+    <img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+  </a>
+
+  <a href="https://t.me/qqwozz">
+    <img src="https://img.shields.io/badge/Telegram-000000?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram">
+  </a>
+
+  <a href="https://leetcode.com/u/oonixxxxx/">
+    <img src="https://img.shields.io/badge/LeetCode-000000?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode">
+  </a>
+
+  <br>
+
+  <a href="mailto:qqwozz@internet.ru">
+    <img src="https://img.shields.io/badge/📬%20Open%20to%20Collaborate-000000?style=for-the-badge&logo=github&logoColor=white" alt="Email">
+  </a>
+</div>
+
+<br>
+
+> Code is never finished. It only becomes slightly less terrible over time.
+
+<br>
+
+<div align="center">
+  <img src="assets/banner2.jpg" alt="Contributions" width="100%">
+</div>
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/qqwozz/qqwozz/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake" width="100%">
+</div>
+
+<br><br>
+
+<div align="center">
+
+<h3><img src="assets/stack.svg" width="100%" alt="Tech Stack"></h3>
+
+<img src="https://skillicons.dev/icons?i=redis,pytorch,aws,grafana,linux,figma,django,fastapi,go,kubernetes,postgresql,ts,git,prometheus,tensorflow,postman,python,apple,nginx,mongodb,docker,mysql,cpp,vscode&perline=12" alt="Tech Stack" />
+
+</div>
+
+<br clear="all"/>
+
+<br>
+
+<div align="center">
+
+<img src="https://leetcard.jacoblin.cool/oonixxxxx?theme=dark&font=El%20Messiri&ext=heatmap" alt="LeetCode Stats" />
+
+<br>
+
+![Profile Views](https://komarev.com/ghpvc/?username=qqwozz&color=0d1117&style=for-the-badge&label=PROFILE+VIEWS)
+
+</div>

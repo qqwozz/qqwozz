@@ -1,6 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 56 56" width="56" height="56">
-  <rect width="56" height="56" rx="12" fill="#171616"/>
-  <g stroke="#ff814d" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none">
-    <path d="M10 17l18-6 18 6v26l-18-6-18 6ZM28 11v26M16 23l6-2m-6 9 6-2m12-7 6 2m-6 5 6 2"/>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" width="132" height="32" viewBox="0 0 132 32">
+  <rect width="132" height="32"/>
+  <path fill="white" fill-rule="evenodd" transform="translate(9 6) scale(2)" d="M0 1h4v1h2V1h4v8H6v1H4V9H0ZM1 2v6h3V3H3V2ZM9 2H7v1H6v5h3Z"/>
+  <text x="40" y="21" font-family="Consolas, monospace" font-size="15" font-weight="bold" letter-spacing="1" fill="white">RUBIUM</text>
 </svg>
