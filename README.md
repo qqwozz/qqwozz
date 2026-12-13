@@ -7,13 +7,15 @@
 
 ### Hey there! I'm qqwozz
 
-Backend developer focused on Go and Python. I build APIs, payment services, and backend infrastructure — with a particular interest in high-load systems, concurrency, and squeezing out latency.
-
-Currently looking for Go backend roles where performance and clean architecture actually matter.
+I build APIs and payment services in Go and Python. I'm looking for a Go backend role where I can work on high-load systems and keep latency low.
 
 When I'm not shipping code, I'm solving competitive programming problems, reading about system design, or turning a five-minute task into a three-hour automation project.
 
 <br clear="all">
+
+<img src="assets/fetch.svg" width="100%" alt="Marble bust dissolving into pixels beside a terminal. Backend developer working with Go, Python and C++ on APIs, payments, concurrency and latency. Open to Go roles.">
+
+<img src="assets/wave.svg" width="100%" alt="">
 
 <img src="assets/qqwozz_github_banner_v2.svg" width="100%" alt="qqwozz — Backend Engineering">
 
@@ -31,41 +33,35 @@ E-commerce platform with payments, backend APIs and Docker.
 Open-source learning environment.
 <br clear="all"/>
 
+<img src="assets/wave.svg" width="100%" alt="">
+
 <div align="center">
   <img src="assets/banner1.jpg" alt="Connect" width="100%">
-  <br><br>
-
-  <a href="https://github.com/qqwozz">
-    <img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
-  </a>
-
-  <a href="https://t.me/qqwozz">
-    <img src="https://img.shields.io/badge/Telegram-000000?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram">
-  </a>
-
-  <a href="https://leetcode.com/u/oonixxxxx/">
-    <img src="https://img.shields.io/badge/LeetCode-000000?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode">
-  </a>
-
+  <img src="assets/column.svg" align="left" width="14%" alt="">
+  <img src="assets/column.svg" align="right" width="14%" alt="">
   <br>
-
-  <a href="mailto:qqwozz@internet.ru">
-    <img src="https://img.shields.io/badge/📬%20Open%20to%20Collaborate-000000?style=for-the-badge&logo=github&logoColor=white" alt="Email">
-  </a>
+  <a href="https://github.com/qqwozz"><img src="assets/github.svg" width="31%" alt="GitHub"></a>
+  <a href="https://t.me/qqwozz"><img src="assets/telegram.svg" width="31%" alt="Telegram"></a>
+  <br>
+  <a href="https://leetcode.com/u/oonixxxxx/"><img src="assets/leetcode.svg" width="31%" alt="LeetCode"></a>
+  <a href="mailto:qqwozz@internet.ru"><img src="assets/email.svg" width="31%" alt="Email"></a>
 </div>
 
-<br>
+<br clear="all">
 
 > Code is never finished. It only becomes slightly less terrible over time.
 
-<br>
+<img src="assets/wave.svg" width="100%" alt="">
 
 <div align="center">
   <img src="assets/banner2.jpg" alt="Contributions" width="100%">
 </div>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/qqwozz/qqwozz/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake" width="100%">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/qqwozz/qqwozz/output/github-contribution-grid-snake-dark.svg">
+    <img src="https://raw.githubusercontent.com/qqwozz/qqwozz/output/github-contribution-grid-snake.svg" alt="GitHub contribution snake" width="100%">
+  </picture>
 </div>
 
 <br><br>
@@ -89,5 +85,7 @@ Open-source learning environment.
 <br>
 
 ![Profile Views](https://komarev.com/ghpvc/?username=qqwozz&color=0d1117&style=for-the-badge&label=PROFILE+VIEWS)
+
+<img src="assets/shutdown.svg" width="100%" alt="End of session">
 
 </div>

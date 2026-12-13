@@ -21,8 +21,8 @@ jobs:
         with:
           github_user_name: qqwozz
           outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg
+            dist/github-contribution-grid-snake.svg?color_snake=#000000&color_dots=#eeeeee,#c6c6c6,#999999,#686868,#353535
+            dist/github-contribution-grid-snake-dark.svg?color_snake=#ffffff&color_dots=#222222,#454545,#777777,#aaaaaa,#d5d5d5
 
       - name: Deploy to output branch
         uses: peaceiris/actions-gh-pages@v4
