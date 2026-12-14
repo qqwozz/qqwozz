@@ -1,5 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" font-family="'Fira Code', Consolas, 'Courier New', monospace">
-  <defs>
+<svg xmlns="http://www.w3.org/2000/svg" width="1480" height="864" viewBox="0 0 1480 864" font-family="Consolas,'Courier New',monospace">
+<title>qqwozz — MacBook</title>
+<defs>
     <filter id="softGlow">
       <feGaussianBlur stdDeviation="2.4" result="blur"/>
       <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
@@ -9,49 +10,61 @@
       <stop offset="0.5" stop-color="#eeeeee" stop-opacity="0.8"/>
       <stop offset="1" stop-color="#777777" stop-opacity="0.15"/>
     </linearGradient>
-  </defs>
-
-  <rect width="1200" height="320" rx="16" fill="#050505"/>
-  <rect x="0.5" y="0.5" width="1199" height="319" rx="16" fill="none" stroke="#303030"/>
-
-  <text x="30" y="36" font-size="13" fill="#777777">qqwozz / field-notes</text>
-  <text x="1170" y="36" font-size="13" fill="#777777" text-anchor="end">MODE: ITERATION</text>
-
-  <text x="30" y="91" font-size="12" letter-spacing="3" fill="#858585">I DON'T JUST WRITE CODE.</text>
-  <text x="28" y="139" font-size="39" font-weight="600" letter-spacing="-1.4" fill="#f5f5f5">I MAKE IDEAS</text>
-  <text x="28" y="184" font-size="39" font-weight="600" letter-spacing="-1.4" fill="#f5f5f5">SURVIVE PRODUCTION.</text>
-  <rect x="30" y="201" width="90" height="3" rx="1.5" fill="#f5f5f5">
+  
+<linearGradient id="metal"><stop offset="0" stop-color="#484950"/><stop offset="0.01" stop-color="#fafafa"/><stop offset="0.04" stop-color="#81848a"/><stop offset="0.12" stop-color="#bbbfc5"/><stop offset="0.5" stop-color="#d9dce0"/><stop offset="0.88" stop-color="#bbbfc5"/><stop offset="0.96" stop-color="#81848a"/><stop offset="0.99" stop-color="#fafafa"/><stop offset="1" stop-color="#484950"/></linearGradient>
+<linearGradient id="edge" x2="0" y2="1"><stop stop-color="#a1a5ad"/><stop offset="1" stop-color="#28292d"/></linearGradient>
+<radialGradient id="shadow"><stop stop-opacity=".55"/><stop offset="1" stop-opacity="0"/></radialGradient>
+</defs>
+<ellipse cx="740" cy="841" rx="740" ry="21" fill="url(#shadow)"/>
+<rect x="121" y="12" width="1238" height="804" rx="39" fill="#080809" stroke="url(#metal)" stroke-width="5"/>
+<g transform="translate(140 31)">
+<rect width="1200" height="750" rx="21" fill="#050505" stroke="#19191b"/>
+<path d="M518 -2Q524 0 524 6V21Q524 33 536 33H664Q676 33 676 21V6Q676 0 682 -2" fill="#080809"/>
+<circle cx="600" cy="13" r="6" fill="#111624" stroke="#242428"/><circle cx="601" cy="12" r="2" fill="#343f53"/>
+<g fill="#999" font-size="21">
+<text x="50" y="81">qqwozz / field-notes</text><text x="1150" y="81" text-anchor="end">MODE: ITERATION</text>
+<path d="M50 110H1150M50 551H1150" stroke="#333"/>
+<text x="50" y="201" letter-spacing="5">I DON'T JUST WRITE CODE.</text>
+<g fill="#fafafa" font-size="89" font-weight="bold" letter-spacing="-4">
+<text x="45" y="307">I MAKE IDEAS</text>
+<text x="45" y="405">SURVIVE PRODUCTION.</text></g>
+<rect x="50" y="442" width="90" height="3" rx="1.5" fill="#f5f5f5">
     <animate attributeName="width" values="24;90;24" dur="3s" repeatCount="indefinite"/>
   </rect>
-  <text x="30" y="230" font-size="13" fill="#858585">backend engineering / ML experiments / systems thinking</text>
+  <text x="50" y="508" font-size="24" fill="#aaa">backend engineering / ML experiments / systems thinking</text>
 
-  <line x1="30" y1="248" x2="1170" y2="248" stroke="#292929"/>
-  <text x="30" y="270" font-size="11" fill="#707070">THE LOOP</text>
-
-  <line x1="105" y1="292" x2="1095" y2="292" stroke="url(#line)" stroke-width="1.5" stroke-dasharray="3 7"/>
+  
+<text x="50" y="599" letter-spacing="3">THE LOOP</text></g>
+<g transform="translate(0 376)">
+<line x1="105" y1="292" x2="1095" y2="292" stroke="url(#line)" stroke-width="1.5" stroke-dasharray="3 7"/>
   <path id="loop" d="M105 292 H1095" fill="none"/>
   <g fill="#f5f5f5" filter="url(#softGlow)">
-    <circle r="3.5"><animateMotion dur="4.5s" repeatCount="indefinite" begin="0s"><mpath href="#loop"/></animateMotion></circle>
-    <circle r="3.5"><animateMotion dur="4.5s" repeatCount="indefinite" begin="1.125s"><mpath href="#loop"/></animateMotion></circle>
-    <circle r="3.5"><animateMotion dur="4.5s" repeatCount="indefinite" begin="2.25s"><mpath href="#loop"/></animateMotion></circle>
-    <circle r="3.5"><animateMotion dur="4.5s" repeatCount="indefinite" begin="3.375s"><mpath href="#loop"/></animateMotion></circle>
+    <circle r="4"><animateMotion dur="4.5s" repeatCount="indefinite" begin="-4.5s" path="M105 292 H1095"/></circle>
+    <circle r="4"><animateMotion dur="4.5s" repeatCount="indefinite" begin="-3.375s" path="M105 292 H1095"/></circle>
+    <circle r="4"><animateMotion dur="4.5s" repeatCount="indefinite" begin="-2.25s" path="M105 292 H1095"/></circle>
+    <circle r="4"><animateMotion dur="4.5s" repeatCount="indefinite" begin="-1.125s" path="M105 292 H1095"/></circle>
   </g>
 
   <g fill="#090909" stroke="#414141" stroke-width="1.2">
-    <rect x="43" y="277" width="124" height="30" rx="7"/>
-    <rect x="286" y="277" width="124" height="30" rx="7"/>
-    <rect x="529" y="274" width="142" height="36" rx="8" stroke="#f0f0f0">
+    <rect x="13" y="265" width="184" height="54" rx="7"/>
+    <rect x="256" y="265" width="184" height="54" rx="7"/>
+    <rect x="503" y="254" width="194" height="76" rx="8" stroke="#f0f0f0">
       <animate attributeName="stroke-opacity" values="1;0.4;1" dur="2.4s" repeatCount="indefinite"/>
     </rect>
-    <rect x="772" y="277" width="124" height="30" rx="7"/>
-    <rect x="1015" y="277" width="142" height="30" rx="7"/>
+    <rect x="742" y="265" width="184" height="54" rx="7"/>
+    <rect x="985" y="265" width="202" height="54" rx="7"/>
   </g>
-  <g font-size="12" text-anchor="middle" fill="#d8d8d8">
-    <text x="105" y="296">observe</text>
-    <text x="348" y="296">design</text>
-    <text x="600" y="289" fill="#ffffff">build()</text>
-    <text x="600" y="302" font-size="9" fill="#999999">test / refine</text>
-    <text x="834" y="296">ship</text>
-    <text x="1086" y="296">learn + repeat</text>
+  <g font-size="20" text-anchor="middle" fill="#d8d8d8">
+    <text x="105" y="299">observe</text>
+    <text x="348" y="299">design</text>
+    <text x="600" y="287" fill="#ffffff">build()</text>
+    <text x="600" y="312" font-size="16" fill="#999999">test / refine</text>
+    <text x="834" y="299">ship</text>
+    <text x="1086" y="299">learn + repeat</text>
   </g>
+
+</g></g>
+<path fill="url(#edge)" d="M20 817H1460Q1445 841 1380 841H100Q35 841 20 817"/>
+<rect x="20" y="800" width="1440" height="18" rx="3" fill="url(#metal)"/>
+<path fill="url(#edge)" d="M620 800H860Q856 814 840 814H640Q624 814 620 800"/>
 </svg>
