@@ -2,7 +2,7 @@
 
 I build APIs and payment services in **Go** and **Python**. I’m interested in concurrency, database design and keeping latency low under load.
 
-**Open to Go backend roles** · [Email](mailto:qqwozz@internet.ru) · [Telegram](https://t.me/qqwozz)
+**Open to Go backend roles** · [Email](mailto:qqwozz@internet.ru) · [@qqwozz](https://t.me/qqwozz)
 
 ## Selected projects
 
@@ -48,4 +48,4 @@ Each block represents one day. Taller blocks mean more contributions. Weeks star
 
 I solve [algorithm problems on LeetCode](https://leetcode.com/u/oonixxxxx/), read about system design and occasionally spend three hours automating a five-minute task.
 
-If you’re hiring a Go developer or want to talk about a project, [message me on Telegram](https://t.me/qqwozz) or [send me an email](mailto:qqwozz@internet.ru).
+If you’re hiring a Go developer or want to talk about a project, message me on Telegram at [@qqwozz](https://t.me/qqwozz) or [send me an email](mailto:qqwozz@internet.ru).
