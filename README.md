@@ -20,17 +20,17 @@ Two people click the same seat. Redis grants the first request a seven-minute ho
 
 `Go` `Redis` · [Explore the booking flow ↗](https://qqwozz.github.io/Cinema-Booking-System/)
 
-### 03 / [AutoAdmin](https://github.com/qqwozz/autoadmin)
+### 03 / [Rubium](https://github.com/qqwozz/Rubium)
 
-I paired a scheduling API with a Telegram bot so admins can check availability, confirm appointments and record no-shows without leaving the chat.
+Rubium is an open-source study platform for math and computer science exams. Students can practice problems, build mock exams and work together in shared notebooks.
 
-`Go` `SQLite` `Docker` `Telegram Bot API`
+`Vue` `Go` `Python` `PostgreSQL`
 
 ## GitHub activity
 
-[![3D contribution calendar for qqwozz over the last 52 weeks](assets/activity.svg)](https://github.com/qqwozz?tab=overview)
+[![3D contribution calendar for qqwozz over the last year](assets/activity.svg)](https://github.com/qqwozz?tab=overview)
 
-Each block represents one day. Taller blocks mean more contributions. Weeks run from left to right.
+Each block represents one day. Taller blocks mean more contributions. Weeks start on Sunday and run from left to right. The chart updates daily.
 
 ## Tools I use
 
