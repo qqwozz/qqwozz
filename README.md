@@ -1,4 +1,4 @@
-![qqwozz — Backend Engineer. A couple in an art gallery.](assets/profile.png)
+![qqwozz — Backend Engineer. A portrait with a blurred face in a gallery beside Christ in the Desert.](assets/profile.png)
 
 I build APIs and payment services in **Go** and **Python**. I’m interested in concurrency, database design and keeping latency low under load.
 
