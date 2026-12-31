@@ -1,120 +1,51 @@
-<div align="center">
-  <img src="https://raw.githubusercontent.com/qqwozz/qqwozz/main/assets/tvv.jpg" width="100%">
-</div>
+![qqwozz — Backend Engineer. A couple in an art gallery.](assets/profile.png)
 
-<div align="center">
+I build APIs and payment services in **Go** and **Python**. I’m interested in concurrency, database design and keeping latency low under load.
 
-# qqwozz
+**Open to Go backend roles** · [Email](mailto:qqwozz@internet.ru) · [Telegram](https://t.me/qqwozz)
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=FFFFFF&center=true&vCenter=true&multiline=true&repeat=true&width=600&height=100&lines=Backend+Developer;Go+%7C+Python+%7C+C%2B%2B;Building+things+that+work" alt="Typing SVG" />
+## Selected projects
 
-<br>
+![A bank card, cinema seats and an appointment calendar](assets/projects.png)
 
-</div>
+### 01 / [QW Pay](https://github.com/qqwozz/qw_pay)
 
-<img src="https://raw.githubusercontent.com/qqwozz/qqwozz/main/assets/avatar.png" width="210" align="left">
+What if a transfer succeeds, but the client times out before it gets a response? I built a payment system for internal bank transfers with idempotent requests so a retry won’t move the money twice.
 
-<div align="justify">
+`Go` `PostgreSQL` `REST API`
 
-### Hey there! I'm qqwozz
+### 02 / [Cinema Booking](https://github.com/qqwozz/Cinema-Booking-System)
 
-Backend developer focused on Go and Python. I build APIs, payment services, and backend infrastructure — with a particular interest in high-load systems, concurrency, and squeezing out latency.
+Two people click the same seat. Redis grants the first request a seven-minute hold in a single atomic operation. If the customer confirms, the seat stays booked. Otherwise, it becomes available again automatically.
 
-Currently looking for Go backend roles where performance and clean architecture actually matter.
+`Go` `Redis` · [Explore the booking flow ↗](https://qqwozz.github.io/Cinema-Booking-System/)
 
-When I'm not shipping code, I'm solving competitive programming problems, reading about system design, or turning a five-minute task into a three-hour automation project.
+### 03 / [AutoAdmin](https://github.com/qqwozz/autoadmin)
 
-<br><br>
+I paired a scheduling API with a Telegram bot so admins can check availability, confirm appointments and record no-shows without leaving the chat.
 
-<div>
-     
-  <p align="center">
-    <img src="assets/qqwozz_github_banner_v2.svg" width="100%" alt="qqwozz — Backend Engineering">
-  </p>
-</div>
+`Go` `SQLite` `Docker` `Telegram Bot API`
 
-<img src="https://raw.githubusercontent.com/qqwozz/qqwozz/main/assets/illustration.png" width="170" align="right">
+## GitHub activity
 
-### Featured Projects
+[![3D contribution calendar for qqwozz over the last 52 weeks](assets/activity.svg)](https://github.com/qqwozz?tab=overview)
 
-<a href="https://github.com/qqwozz/qw_pay">
-  <img src="https://img.shields.io/badge/QW%20Pay-000000?style=for-the-badge&logo=github&logoColor=white">
-</a>
-&nbsp; Payment processing service in Go — handles 3000+ RPS at p99 &lt;15ms.<br>
+Each block represents one day. Taller blocks mean more contributions. Weeks run from left to right.
 
-<a href="https://github.com/qqwozz/enf-shop">
-  <img src="https://img.shields.io/badge/ENF%20Shop-000000?style=for-the-badge&logo=github&logoColor=white">
-</a>
-&nbsp; E-commerce platform with payments, Docker, backend APIs.<br>
+## Tools I use
 
-<a href="https://github.com/qqwozz/Rubium">
-  <img src="https://img.shields.io/badge/Rubium-000000?style=for-the-badge&logo=github&logoColor=white">
-</a>
-&nbsp; Next-generation open-source educational environment. <br>
+- **Backend** · Go for concurrent services, Python for APIs and automation.
+- **Data** · PostgreSQL and SQLite for persistent records, Redis for short-lived state.
+- **Operations** · Docker and Linux for running services, Prometheus and Grafana for monitoring.
 
-</div>
+## More experiments
 
-<br clear="all"/>
+- **[OAuth 2.0](https://github.com/qqwozz/OAuth_2.0)** · Single sign-on in Go using Auth0 and Google.
+- **[Hand Tracker](https://github.com/qqwozz/hand_tracker)** · A Python experiment in tracking hand movements in real time.
+- **[Perl Log Analyzer](https://github.com/qqwozz/Perl_anlz)** · A web server log analyzer with a generator for sample traffic.
 
-<div align="center">
-  <img src="https://raw.githubusercontent.com/qqwozz/qqwozz/main/assets/banner1.jpg" width="100%">
-  <br><br>
+## Beyond the backend
 
-  <a href="https://github.com/qqwozz">
-    <img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white">
-  </a>
+I solve [algorithm problems on LeetCode](https://leetcode.com/u/oonixxxxx/), read about system design and occasionally spend three hours automating a five-minute task.
 
-  <a href="https://t.me/qqwozz">
-    <img src="https://img.shields.io/badge/Telegram-000000?style=for-the-badge&logo=telegram&logoColor=white">
-  </a>
-
-  <a href="https://leetcode.com/u/oonixxxxx/">
-    <img src="https://img.shields.io/badge/LeetCode-000000?style=for-the-badge&logo=leetcode&logoColor=white">
-  </a>
-
-  <br>
-
-  <a href="mailto:qqwozz@internet.ru">
-    <img src="https://img.shields.io/badge/📬%20Open%20to%20Collaborate-000000?style=for-the-badge&logo=github&logoColor=white">
-  </a>
-</div>
-
-<br>
-
-> Code is never finished. It only becomes slightly less terrible over time.
-
-<br>
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/qqwozz/qqwozz/main/assets/banner2.jpg" width="100%">
-</div>
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/qqwozz/qqwozz/output/github-contribution-grid-snake-dark.svg" width="100%">
-</div>
-
-<br><br>
-
-<div align="center">
-
-### Tech Stack
-
-<img src="https://skillicons.dev/icons?i=redis,pytorch,aws,grafana,linux,figma,django,fastapi,go,kubernetes,postgresql,ts,git,prometheus,tensorflow,postman,python,apple,nginx,mongodb,docker,mysql,cpp,vscode&perline=12" alt="Tech Stack" />
-
-</div>
-
-<br clear="all"/>
-
-<br>
-
-<div align="center">
-
-<img src="https://leetcard.jacoblin.cool/oonixxxxx?theme=dark&font=El%20Messiri&ext=heatmap" alt="LeetCode Stats" />
-
-### Let's Connect
-
-<br>
-
-![Profile Views](https://komarev.com/ghpvc/?username=qqwozz&color=0d1117&style=for-the-badge&label=PROFILE+VIEWS)
-
-</div>
+If you’re hiring a Go developer or want to talk about a project, [message me on Telegram](https://t.me/qqwozz) or [send me an email](mailto:qqwozz@internet.ru).
