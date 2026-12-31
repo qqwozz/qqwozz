@@ -6,7 +6,7 @@ I build APIs and payment services in **Go** and **Python**. I’m interested in 
 
 ## Selected projects
 
-![A bank card, cinema seats and an appointment calendar](assets/projects.png)
+![A bank card, a moviegoer in 3D glasses and a marble philosopher reading beneath a floating cube](assets/projects.png)
 
 ### 01 / [QW Pay](https://github.com/qqwozz/qw_pay)
 
